@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rwd-master-009-cache-v006';
+const CACHE_NAME = 'rwd-master-015-cache-v006';
 self.addEventListener("install", event => { self.skipWaiting(); });
 self.addEventListener("activate", event => {
   event.waitUntil((async()=>{
@@ -8,3 +8,6 @@ self.addEventListener("activate", event => {
   })());
 });
 self.addEventListener("fetch", event => { /* network-first/offline-safe shell handled by browser cache */ });
+
+// Build 015 cache bump
+const RWD_BUILD_015 = 'SBA-A001-RWD-MASTER-015';
